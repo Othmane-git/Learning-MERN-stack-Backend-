@@ -1,0 +1,64 @@
+20260519	19:10:33	e8146594-4ca7-4132-941b-dfd19015676a	Error: Not allowed by CORS
+20260519	20:10:30	adb9e8d7-632e-46d6-a79c-991cee90b776	TypeError: Cannot read properties of undefined (reading 'id')
+20260519	20:14:14	e0f3fdd0-3fef-4ae8-bc97-e33c0efff848	SyntaxError: Unexpected token '"', ""firstname"... is not valid JSON
+20260519	20:14:38	f90069c7-dff7-4812-9050-e2404aab3527	SyntaxError: Unexpected token '"', ""\"firstna"... is not valid JSON
+20260519	20:14:42	06105d40-dd39-47b8-b98d-0c3130835760	SyntaxError: Unexpected token '"', ""\"firstna"... is not valid JSON
+20260519	20:14:52	d7c18004-8861-4339-a6ba-dff5dd23f451	SyntaxError: Unexpected token '"', ""\"firstna"... is not valid JSON
+20260519	20:16:32	953edfd0-0dcc-4a6f-9873-58850b94ea72	TypeError: Cannot read properties of undefined (reading 'id')
+20260519	20:16:40	97c7a617-feb5-45f0-bc5a-5c65245425b5	TypeError: Cannot read properties of undefined (reading 'id')
+20260519	20:17:10	c6193440-eaee-458e-a01e-89ad8459990e	TypeError: Cannot read properties of undefined (reading 'id')
+20260519	20:18:07	31f2f9f4-a6cf-4f37-8b09-98e185b80b0c	TypeError: Cannot read properties of undefined (reading 'id')
+20260519	20:18:41	0ef9a7ae-7b85-4e58-87c8-cce085728775	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	12:23:38	32cf9ff6-4f7d-4953-9740-7a178678e478	TypeError: Converting circular structure to JSON
+    --> starting at object with constructor 'Object'
+    --- property 'employees' closes the circle
+20260520	12:32:40	b7e459c6-3898-484f-b7a1-5e9e3663835f	TypeError: Cannot set properties of undefined (setting 'firstname')
+20260520	12:33:05	b2e45f88-62fd-4db0-8102-e394f2a1b2b8	TypeError: Cannot set properties of undefined (setting 'firstname')
+20260520	12:33:37	8097b875-420b-4625-b681-be8096814af8	TypeError: Cannot set properties of undefined (setting 'firstname')
+20260520	12:44:17	abed2fc4-1f40-48b5-bcae-34cb92a5305e	Error: Cannot set headers after they are sent to the client
+20260520	12:44:17	df60075d-4a66-4bdb-8011-b9bbf747b638	Error: Cannot set headers after they are sent to the client
+20260520	12:44:18	45d1103c-2ee3-41d1-a521-3690e18ba966	Error: Cannot set headers after they are sent to the client
+20260520	12:44:19	133e7b45-aa63-4fbf-9e9e-f776b789d68e	Error: Cannot set headers after they are sent to the client
+20260520	12:44:19	731ca947-02fe-4683-a4b1-eff65173e789	Error: Cannot set headers after they are sent to the client
+20260520	12:44:19	a5860393-d26b-4e5f-99a9-88392b6cc573	Error: Cannot set headers after they are sent to the client
+20260520	12:44:19	3b0a55e3-0c74-4c3a-b61e-af43054115d6	Error: Cannot set headers after they are sent to the client
+20260520	12:44:19	4bcd754c-542e-4047-b9e6-b130c11246ed	Error: Cannot set headers after they are sent to the client
+20260520	13:00:24	38b8df80-0633-4abe-b11d-0b0145274265	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	14:26:41	655632f8-ca71-4694-8875-a584cacf86f6	TypeError: Cannot destructure property 'username' of 'req.body' as it is undefined.
+20260520	14:27:18	701cf840-1aca-4ce8-8240-9374c6aea76e	SyntaxError: Unexpected token '"', ""{\"id\"}"" is not valid JSON
+20260520	15:37:01	a29ab1ed-af03-4102-b589-e8e0865b71ec	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:37:14	0fdfbcfb-36ce-442d-96cf-6b650d67296b	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:37:33	fc112f94-c89d-402f-b1ca-df92d4d4de11	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	15:37:38	d3dcafce-b2b5-4cfd-8247-0aaa185c5375	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	15:37:39	5648262a-46ef-4bdc-ac5f-85f8373b3b76	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	15:37:43	172571c7-ea9a-43c5-9df5-c970e7c873a1	TypeError: Cannot read properties of undefined (reading 'id')
+20260520	15:37:51	981cabea-a81a-4cdc-8644-a4b4cff8f0c3	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:37:52	40baaeb9-3105-4666-9187-acb65c4dcdb9	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:38:10	a969dc1c-f9c0-4088-94e6-2454dbd514ad	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:38:11	fa7bf7f4-418d-4e33-adb6-0abd69d00794	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:38:12	d9ee3dc7-e782-439c-ba58-017066088b17	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:38:33	3aca41e0-bf9a-4929-85f5-26c6ebef9962	TypeError: Cannot read properties of undefined (reading 'authorization')
+20260520	15:46:26	b06b4513-7594-499c-85fb-cfd4b9fa112b	TypeError: Cannot destructure property 'username' of 'req.body' as it is undefined.
+20260520	16:12:51	3ffdc04a-d5a2-4287-af61-fbf1b058424f	ReferenceError: NIL is not defined
+20260520	16:13:26	1b13cce6-2e10-48be-a5f3-b377cd5fb790	TypeError: otherUsers is not iterable
+20260521	13:16:38	dfc0fcb1-d196-4e12-916b-d56097282394	Error: Cannot set headers after they are sent to the client
+20260521	15:12:22	271c3bd0-9713-4e78-a0a5-f8584998da5c	TypeError: Employee.exec is not a function
+20260521	15:16:43	19aad885-53a1-410c-954e-f0e2416c500f	ReferenceError: targetEmployee is not defined
+20260521	15:16:50	9ea4e322-88a7-44b7-b329-c3451d8baef3	ReferenceError: targetEmployee is not defined
+20260521	15:16:56	4afb8e6c-4965-433e-b8e6-f8410da013da	ReferenceError: targetEmployee is not defined
+20260521	15:17:26	da34ffcb-1863-4577-9202-ed095de7ec18	ReferenceError: targetEmployee is not defined
+20260521	15:17:27	8cc1efac-1820-42e2-865d-28df5db27828	ReferenceError: targetEmployee is not defined
+20260521	15:28:00	7626b271-8cd2-4cbe-93b2-687e0dc38aec	ValidationError: User validation failed: password: Path `password` is required., username: Path `username` is required.
+20260521	15:28:35	e476e759-f6c8-4773-8890-1ded6a1e277c	Error: Cannot set headers after they are sent to the client
+20260521	15:35:05	f8b0bdc1-46c2-4f46-80c3-a6025057ae50	Error: Cannot set headers after they are sent to the client
+20260521	15:35:46	c399ff5b-9f82-477a-b0cb-b68be6576e94	Error: Cannot set headers after they are sent to the client
+20260521	15:37:53	75d23b2a-3a9c-42ea-b369-06ad84905c47	Error: Cannot set headers after they are sent to the client
+20260521	15:37:54	01fb1dac-4b80-4513-a51e-c73c6cd6b990	Error: Cannot set headers after they are sent to the client
+20260521	15:37:57	f3fa99ef-0c8c-4dbd-90fc-6aa7d9384ed1	Error: Cannot set headers after they are sent to the client
+20260521	15:37:58	6bd007be-4eff-42c6-8a7f-0e469c1eb45d	Error: Cannot set headers after they are sent to the client
+20260521	15:42:09	aa30478a-b9bb-464a-9677-97a713803e10	Error: Cannot set headers after they are sent to the client
+20260521	15:45:25	03d0844c-33ee-4ace-97ad-87dc814d5ad7	ReferenceError: username is not defined
+20260521	15:45:53	a205f810-74b5-47ba-9c1e-5d2110c8a75e	ReferenceError: username is not defined
+20260521	15:46:03	37ec9f73-cbee-4c32-8cbe-373b8680bf81	ReferenceError: username is not defined
+20260521	15:47:22	c21d316e-96d1-4f1a-9c34-e49b617cf7c5	ReferenceError: username is not defined
+20260521	15:48:01	d69da538-a4e2-4903-9685-357bff943200	ReferenceError: username is not defined
